@@ -28,7 +28,7 @@ load_dotenv()  # Đọc file .env nếu có
 DISCORD_TOKEN = os.getenv("TOKEN")
 
 BOT_OWNERS = [
-    1540585511842881616,
+   1574777881970737333,
 ]
 
 intents = discord.Intents.default()
